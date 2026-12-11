@@ -1,87 +1,136 @@
-# Meu Kit de IA
+paulolesilva
+desafio-delegacao
+Repository navigation
+Code
+Issues
+Pull requests
+Actions
+Projects
+Wiki
+Security and quality
+Insights
+Settings
+Files
+Go to file
+t
+T
+01-prompts
+02-templates
+03-checklists
+04-skills
+05-delegacao-e-automacao
+README.md
+entrega-desafio.md
+desafio-delegacao
+/
+README.md
+in
+main
 
-Desafio de Projeto da [DIO](https://dio.me): monte o seu kit de IA para o dia a dia e delegue uma tarefa real, com você no comando.
+Edit
 
-O kit foi criado pelo Expert Bruno Lima com os prompts, templates, checklists e skills usados nas Aulas. Ele não é uma apostila: abra a pasta que resolve o seu problema, copie o modelo, adapte e use.
+Preview
+Indent mode
 
-**Copie → adapte → teste → confira → melhore**
+Spaces
+Indent size
 
-## Como Fazer o Desafio
+2
+Line wrap mode
 
-Você não precisa instalar nada nem saber programar. Tudo acontece no navegador.
+Soft wrap
+Editing README.md file contents
+ 
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
 
-1. Clique em **Use this template**, depois em **Create a new repository**. Dê um nome simples, como `meu-kit-de-ia`, deixe **Public** e confirme.
-2. Siga os passos abaixo com uma tarefa real da sua semana.
-3. Preencha a seção [Minha Entrega](#minha-entrega) da sua cópia e entregue o link dela na DIO.
+Atalho 1 - Pesquisa Estruturada:
+Quero pesquisar Auditoria Prática de Segurança da Informação, Governança de Dados e Avaliação de Vulnerabilidades em Sistemas Corporativos para preparar um roteiro estruturado de estudos e revisão técnica.
+1. Explique o tema de forma clara.
+2. Separe fatos, interpretações e pontos ainda incertos.
+3. Quando a resposta depender de informação externa ou atual, busque e apresente fontes.
+4. Mostre quais evidências sustentam as principais afirmações.
+5. Sinalize divergências entre fontes quando existirem.
+6. Ao final, resuma o que está bem sustentado e o que ainda precisa ser verificado.
+Formato desejado: resumo
 
-## Os Passos
-
-1. **Escolha uma tarefa real.** Comece pelo trabalho que se repete na sua semana, como preparar uma reunião ou montar um relatório, e não pela ferramenta.
-2. **Pegue um modelo.** Abra a pasta do kit que combina com a sua tarefa. Cada modelo tem um botão de copiar no canto.
-3. **Adapte.** Troque o que está entre colchetes pelo seu contexto, objetivo, dados, limites e formato.
-4. **Teste.** A primeira resposta é um ponto de partida. Ajuste até funcionar para a sua realidade.
-5. **Delegue.** Com o [template de delegação](02-templates/03-delegacao.md), entregue a tarefa à IA. Peça o plano antes de ela começar, acompanhe e valide o resultado.
-6. **Confira.** Provável não é o mesmo que verdadeiro. Revise com o [Pare, Confira, Use](03-checklists/01-pare-confira-use.md) antes de usar.
-
-## O Que Tem no Kit
-
-| Pasta | Para que serve |
-|---|---|
-| [01-prompts](01-prompts) | Pedidos prontos para adaptar: escrita, comunicação, pesquisa, comparação e preparação de reuniões |
-| [02-templates](02-templates) | Estruturas para preencher: bom pedido, pesquisa e decisão, e delegação |
-| [03-checklists](03-checklists) | Revisão de respostas, de textos e de tarefas delegadas |
-| [04-skills](04-skills) | Como criar uma skill, e a Skill Preparador de Reuniões usada nas Aulas |
-| [05-delegacao-e-automacao](05-delegacao-e-automacao) | Gatilhos de automação, supervisão e checkpoints |
-
-## Os Frameworks das Aulas
-
-- **Bom pedido:** contexto + instrução + objetivo + formato. Quanto menos a IA precisa adivinhar, melhor você consegue avaliar a resposta.
-- **Pesquisa e decisão:** pergunta → pesquisa → critérios → comparação → você. Peça fontes quando precisar de informação externa. A decisão final é sua.
-- **Segurança:** pare → confira → use. Valide fatos, números, datas, fontes e contexto.
-- **Atalhos reutilizáveis:** criar → testar → ajustar → salvar. Separe as instruções fixas das informações que mudam a cada uso.
-- **Delegação:** objetivo + contexto + recursos + limites + sucesso. Autonomia funciona melhor quando o resultado esperado está claro.
-- **Supervisão:** definir → delegar → acompanhar → validar. Em tarefas maiores, confira o plano, acompanhe os checkpoints e valide o resultado.
-
-> A IA pode ajudar você a escrever, pesquisar, organizar e executar. A responsabilidade pelo resultado continua sendo sua.
-
----
-
-## Minha Entrega
-
-Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role até aqui. Troque cada frase em itálico pelo que você fez e cole o texto dentro dos blocos já prontos. Para pôr um print, é só colar a imagem com Ctrl+V. No fim, clique em **Commit changes**.
-
-Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal nos textos e nos prints.
-
-### Minha Tarefa Real
-
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
-
-### Meus Atalhos
-
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
-
-```text
-Cole aqui o seu primeiro atalho, já adaptado.
-```
-
-```text
-Cole aqui o seu segundo atalho, já adaptado.
-```
+Atalho 2 - Delegação com Supervisão:
+OBJETIVO: Criar um checklist prático de auditoria inicial para avaliar a segurança da informação, a governança de dados e possíveis vulnerabilidades em sistemas corporativos.
+CONTEXTO: Sou estudante/profissional da área de Gestão de Dados e preciso de um roteiro objetivo para aplicar em uma revisão semanal de conformidade e segurança, alinhado às boas práticas da LGPD e da ISO 27001.
+RECURSOS: Boas práticas consolidadas de mercado (ISO/IEC 27001, NIST CSF, LGPD) e o resumo técnico de auditoria e vulnerabilidades levantado anteriormente.
+LIMITES: Não inventar ferramentas pagas específicas nem recomendar alterações técnicas destrutivas no sistema; não gerar o checklist completo ainda sem a minha aprovação do plano.
+SUCESSO: Um checklist organizado por categorias (Governança de Dados, Controle de Acesso e Avaliação de Vulnerabilidades), com itens claros de verificação (Sim/Não) e critérios objetivos de evidência.
+Antes de começar, mostre como pretende realizar essa tarefa.
 
 ### Minha Delegação
 
-```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
-```
+OBJETIVO: Criar um checklist prático de auditoria inicial para avaliar a segurança da informação, a governança de dados e possíveis vulnerabilidades em sistemas corporativos.
+
+CONTEXTO: Sou estudante/profissional da área de Gestão de Dados e preciso de um roteiro objetivo para aplicar em uma revisão semanal de conformidade e segurança, alinhado às boas práticas da LGPD e da ISO 27001.
+
+RECURSOS: Boas práticas consolidadas de mercado (ISO/IEC 27001, NIST CSF, LGPD) e o resumo técnico de auditoria e vulnerabilidades levantado anteriormente.
+
+LIMITES: Não inventar ferramentas pagas específicas nem recomendar alterações técnicas destrutivas no sistema; não gerar o checklist completo ainda sem a minha aprovação do plano.
+
+SUCESSO: Um checklist organizado por categorias (Governança de Dados, Controle de Acesso e Avaliação de Vulnerabilidades), com itens claros de verificação (Sim/Não) e critérios objetivos de evidência.
+
+Antes de começar, mostre como pretende realizar essa tarefa.
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+A IA apresentou um plano estruturado em 3 pilares (Governança de Dados/LGPD, Controle de Acesso/ISO 27001 e Avaliação de Vulnerabilidades/NIST CSF), definindo de 4 a 5 itens verificáveis por pilar com critérios objetivos de evidência. Antes de autorizar a execução, conferi se o plano respeitava o limite de não sugerir ferramentas pagas específicas nem ações invasivas nos sistemas.
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+A IA gerou o resumo técnico fundamentado em fontes oficiais (LGPD, ISO/IEC 27001, NIST CSF) e o roteiro estruturado. Antes de utilizar o material, conferi se os fatos estavam claramente separados das interpretações de mercado, se as fontes citadas eram válidas e se os critérios de evidência eram aplicáveis na prática sem depender de softwares proprietários.
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Mesmo começando do zero no GitHub e na delegação estruturada com IA, o processo tornou meu fluxo de estudo e revisão técnica muito mais organizado. Aprendi a definir limites claros e a exigir um plano de ação antes da execução, mantendo o controle e a supervisão sobre a qualidade do resultado final.
+
+Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
+Nenhum arquivo escolhido
+Attach files by dragging & dropping, selecting or pasting them.
+Copied! 
